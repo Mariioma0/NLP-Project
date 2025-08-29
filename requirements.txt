@@ -1,0 +1,11 @@
+streamlit
+pyngrok
+rouge_score
+evaluate
+bert_score
+torch
+torchvision
+torchaudio
+transformers
+datasets
+sentencepiece
